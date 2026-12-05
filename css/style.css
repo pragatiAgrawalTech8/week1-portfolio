@@ -34,6 +34,29 @@ a {
     --radius: 12px;
     font-family: system-ui, sans-serif;
 }
+[data-theme="dark"] {
+    --bg: #0f1a1e;
+    --surface: #16262c;
+    --ink: #eef2f1;
+    --muted: #9db0b5;
+    --accent: #f4d58d;
+    --accent-ink: #17262b;
+    --line: #2b4047;
+}
+.theme-btn {
+    background: none;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 0.5rem 0.8rem;
+    min-height: 44px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.theme-btn:hover {
+    border-color: var(--accent);
+}
 .site-header {
     position: sticky;
     top: 0;
@@ -276,7 +299,64 @@ a {
 .projects-section .project-intro{
     padding-bottom: 12px;
 }
+/* contact section */
 
+.contact-section {
+    width: min(680px, 92%);
+    margin-inline: auto;
+    padding: 3rem 0;
+}
+
+.contact-section h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin: 0 0 0.5rem;
+}
+
+.contact-links {
+    list-style: none;
+    padding: 0;
+    margin: 1.2rem 0 2rem;
+}
+
+.contact-form {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.contact-form label {
+    font-weight: 600;
+    margin-top: 0.6rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--accent);
+}
+
+#form-status {
+    min-height: 1.5rem;
+    margin: 0.4rem 0;
+    font-weight: 600;
+}
+
+.contact-form .btn {
+    justify-self: start;
+    cursor: pointer;
+}
+.project[hidden] {
+    display: none;
+}
 @media (max-width: 768px) {
     .nav {
         flex-direction: column;

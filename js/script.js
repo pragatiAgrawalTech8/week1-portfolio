@@ -111,3 +111,58 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+const chips = document.querySelectorAll('.chip');
+const projects = document.querySelectorAll('.project');
+
+chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+        const filter = chip.dataset.filter;
+
+        chips.forEach(function (c) {
+            c.classList.remove('active');
+        });
+        chip.classList.add('active');
+
+        projects.forEach(function (project) {
+            const show = filter === 'all' || project.dataset.cat === filter;
+            project.hidden = !show;
+        });
+    });
+});
+const form = document.getElementById('contact-form');
+
+if (form) {
+    const status = document.getElementById('form-status');
+
+    form.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        if (!form.checkValidity()) {
+            status.textContent = 'Please fill in all fields correctly.';
+            form.reportValidity();
+            return;
+        }
+
+        status.textContent = 'Thank you! Your message has been sent.';
+        form.reset();
+    });
+}
+const root = document.documentElement;
+const themeBtn = document.querySelector('.theme-btn');
+
+try {
+    root.dataset.theme = localStorage.getItem('theme') || 'light';
+} catch (e) {
+    root.dataset.theme = 'light';
+}
+
+if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+
+        try {
+            localStorage.setItem('theme', next);
+        } catch (e) {}
+    });
+}
