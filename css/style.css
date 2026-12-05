@@ -14,7 +14,7 @@ body {
     color: var(--ink);
     line-height: 1.6;
 }
-
+main { padding-top: 30px; }
 img {
     max-width: 100%;
     height: auto;
@@ -130,7 +130,7 @@ a {
 .skills-section {
     width: min(1100px, 92%);
     margin-inline: auto;
-    padding: 3rem 0;
+    /* padding: 6rem 0 3rem 0;  */
 }
 .hero-text {
     max-width: 640px;
