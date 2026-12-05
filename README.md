@@ -38,7 +38,7 @@ portfolio-website/
 2. Open `index.html` in any browser.
 
 ## Live Demo
-https://github.com/pragatiAgrawalTech8/week1-portfolio
+https://week1-portfolio-weintern.vercel.app/
 
 ## Screenshots
 ![Home desktop](screenshots/portfolio-home-desktop.png)
