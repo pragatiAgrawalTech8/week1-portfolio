@@ -161,6 +161,26 @@ a {
     border-radius: 50%;
     border: 4px solid var(--line);
 }
+.hero,
+.skills-section,
+.featured-section {
+    width: min(1100px, 92%);
+    margin-inline: auto;
+    padding: 3rem 0;
+}
+.hero,
+.skills-section,
+.featured-section {
+    width: min(1100px, 92%);
+    margin-inline: auto;
+    padding: 3rem 0;
+}
+#featured h2{
+    margin-bottom: 10px;
+}
+.card{
+    margin-bottom: 10px;
+}
 .muted {
     color: var(--muted);
     font-weight: 600;
